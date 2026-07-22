@@ -96,7 +96,7 @@ smart_agri/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/rizzit17/SmartAgri.git
+git clone https://github.com/sidverma2407-png/SmartAgri.git
 cd SmartAgri
 ```
 
